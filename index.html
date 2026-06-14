@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="">
+  <title></title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ── Navigation ────────────────────────────────── -->
+  <nav class="nav" id="nav-mount" aria-label="Main navigation"></nav>
+
+  <main>
+    <!-- ── Hero ──────────────────────────────────────── -->
+    <section class="hero" id="hero" aria-labelledby="hero-headline">
+
+      <!-- Animated background layers -->
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__blob hero__blob--1"></div>
+        <div class="hero__blob hero__blob--2"></div>
+        <div class="hero__blob hero__blob--3"></div>
+        <div class="hero__blob hero__blob--4"></div>
+        <div class="hero__grid"></div>
+        <div class="hero__noise"></div>
+      </div>
+
+      <div class="hero__inner container">
+
+        <!-- Left: Text content (populated by controller) -->
+        <div class="hero__text" id="hero-text-mount"></div>
+
+        <!-- Right: Dashboard mockup (CSS+divs only) -->
+        <div class="hero__visual" aria-hidden="true">
+          <div class="db-glow"></div>
+          <div class="dashboard">
+
+            <!-- Browser chrome -->
+            <div class="db-chrome">
+              <div class="db-chrome__dots">
+                <span class="db-chrome__dot db-chrome__dot--red"></span>
+                <span class="db-chrome__dot db-chrome__dot--yellow"></span>
+                <span class="db-chrome__dot db-chrome__dot--green"></span>
+              </div>
+              <div class="db-chrome__urlbar" id="db-chrome-url"></div>
+              <div class="db-chrome__spacer"></div>
+            </div>
+
+            <!-- Dashboard body -->
+            <div class="db-body">
+
+              <!-- Sidebar -->
+              <aside class="db-sidebar">
+                <div class="db-sidebar__logo" id="db-sidebar-logo"></div>
+                <nav class="db-sidebar__nav" id="db-sidebar-nav" aria-label="Dashboard navigation"></nav>
+                <div class="db-sidebar__spacer"></div>
+                <div class="db-sidebar__avatar"></div>
+              </aside>
+
+              <!-- Main panel -->
+              <div class="db-main">
+
+                <!-- Top bar -->
+                <div class="db-topbar">
+                  <div class="db-topbar__left">
+                    <div class="db-topbar__title" id="db-topbar-title"></div>
+                  </div>
+                  <div class="db-topbar__right">
+                    <div class="db-search">
+                      <span class="db-search__icon">⊕</span>
+                      <div class="db-search__bar"></div>
+                    </div>
+                    <div class="db-btn-group">
+                      <div class="db-btn">Share</div>
+                      <div class="db-btn db-btn--primary">+ New</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Dashboard content area -->
+                <div class="db-content">
+
+                  <!-- KPI cards row -->
+                  <div class="db-kpis" id="db-kpis"></div>
+
+                  <!-- Charts row -->
+                  <div class="db-charts">
+
+                    <!-- Bar chart -->
+                    <div class="db-chart db-chart--bar">
+                      <div class="db-chart__hdr">
+                        <div class="db-chart__title" id="db-bar-title"></div>
+                        <div class="db-chart__pill">Monthly</div>
+                      </div>
+                      <div class="db-bar-chart" id="db-bar-chart"></div>
+                    </div>
+
+                    <!-- Donut chart -->
+                    <div class="db-chart db-chart--donut">
+                      <div class="db-chart__hdr">
+                        <div class="db-chart__title" id="db-donut-title"></div>
+                      </div>
+                      <div class="db-donut-wrap">
+                        <div class="db-donut-ring">
+                          <div class="db-donut"></div>
+                          <div class="db-donut__hole"></div>
+                        </div>
+                        <div class="db-donut__legend" id="db-donut-legend"></div>
+                      </div>
+                    </div>
+
+                  </div>
+
+                  <!-- Mini table -->
+                  <div class="db-table-card">
+                    <div id="db-table"></div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── Features ──────────────────────────────────── -->
+    <section class="features section" id="features" aria-labelledby="features-headline">
+      <div class="container" id="features-mount"></div>
+    </section>
+
+    <!-- ── Pricing ────────────────────────────────────── -->
+    <section class="pricing section" id="pricing" aria-labelledby="pricing-headline">
+      <div class="container" id="pricing-mount"></div>
+    </section>
+  </main>
+
+  <!-- ── Footer ────────────────────────────────────── -->
+  <footer class="footer" id="footer-mount" aria-label="Site footer"></footer>
+
+  <!-- Data models -->
+  <script src="data/content.js"></script>
+  <script src="data/features.js"></script>
+  <script src="data/pricing.js"></script>
+  <!-- Controllers -->
+  <script src="controllers/router.js"></script>
+  <script src="controllers/app.js"></script>
+</body>
+</html>
